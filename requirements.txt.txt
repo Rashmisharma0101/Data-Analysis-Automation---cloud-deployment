@@ -1,6 +1,6 @@
 streamlit
 pandas
 matplotlib
-prophet
+prophet==1.1.5
 groq
 numpy
